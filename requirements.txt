@@ -1,0 +1,7 @@
+gradio
+torch
+numpy
+librosa
+openai
+soundfile
+requests
